@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Company Profile Page</title>
+  <style>
+    /* Reset default margin */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Header with logo + nav */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #2c3e50;
+      color: white;
+      padding: 10px 20px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Main content */
+    main {
+      margin-top: 70px;   /* space for fixed header */
+      margin-bottom: 50px; /* space for fixed footer */
+      padding: 20px;
+    }
+
+    /* Footer */
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Company Logo">
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <h1>Welcome to Our Company</h1>
+    <p>
+      This is the company profile page. Scroll down to read more content.
+    </p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut libero vel velit facilisis laoreet...</p>
+    <p>More content here to make the page scrollable...</p>
+    <p>Even more content here for scrolling effect...</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 My Company | All Rights Reserved
+  </footer>
+
+</body>
+</html>
